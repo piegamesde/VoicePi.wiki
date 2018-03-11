@@ -1,10 +1,10 @@
-Welcome to the PiControl wiki!
+Welcome to the VoicePi wiki!
 
 *Under construction:* This whole wiki is far from being finished. While it's content should be fairly up to date, there is still quite a lot missing (see all the TODOs), especially links.
 
 ## Getting started
 
-First of all, grab the latest release TODO link and extract it to the destination folder of your choice. You should have Java 8 or later installed too. Run the `picontrol-<X>.<Y>.<Z>.jar`. If you want some log output, it is recommended to run it from a shell.
+First of all, grab the latest release TODO link and extract it to the destination folder of your choice. You should have Java 8 or later installed too. Run the `voicepi-<X>.<Y>.<Z>.jar`. If you want some log output, it is recommended to run it from a shell.
 
 On the default configuration, there are no activation commands. Just say "TEST" and wait for the response "Hello world". If this happens, the system _actually_ runs out of the box. If not, look at the log to tell if something went wrong. TODO add troubleshooting here. Say "EXIT" to quit the application.
 

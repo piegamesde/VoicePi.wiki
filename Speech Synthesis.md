@@ -5,15 +5,15 @@ A speech synthesis system, also called _text to speech_ (TTS), takes in some tex
 TODO Use proper names and put the class name in the example config. Add real example config.
 
 TODO (below)
-## `de.piegames.picontrol.tts.FreeSpeechEngine`
+## `de.piegames.voicepi.tts.FreeSpeechEngine`
 
 This setting will use the Free TTS engine (TODO link). It is already configured with a dictionary and voice data so it works out of the box. It is written completely in Java.
 
-## `de.piegames.picontrol.tts.StdOutEngine`
+## `de.piegames.voicepi.tts.StdOutEngine`
 
 This engine will just dump anything said to the standard output stream, giving the possibility to pipe the application into an external TTS engine. To do so successfully, you need to disable all logs to stdout unless you want to hear them too. This can be done using the Apache Commons Logging, Log4J and Log4J2 config files.
 
-## `de.piegames.picontrol.tts.CommandSpeechEngine`
+## `de.piegames.voicepi.tts.CommandSpeechEngine`
 
 This engine will run a specific command for every sentence to say and pass the text through stdin of that command. This allows to use external TTS engines easily, without the pain of disabling all logging. If your custom TTS doesn't supprt piping, create a shell script that takes in the piped text and passes it as a parameter in the form your application likes it. Options:
 
@@ -24,10 +24,10 @@ The command to run is specified as in Actions#Command-parameter TODO link. The `
 
 TODO add espeak configuration example.
 
-## `de.piegames.picontrol.tts.QueueSpeechEngine`
+## `de.piegames.voicepi.tts.QueueSpeechEngine`
 
 This engine will store all said commands in a queue so they can be queried from code afterwards. This was created to facilitate the writing of tests but might find its use somewhere else too.
 
-## `de.piegames.picontrol.tts.MutedSpeechEngine`
+## `de.piegames.voicepi.tts.MutedSpeechEngine`
 
 This tts engine will output nothing except for the usual debugging message in the log. If anything fails while loading the tts engine from the configuration, this one will be used as fallback. This allows the application to continue working without crashing.

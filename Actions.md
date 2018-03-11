@@ -36,7 +36,7 @@ This will say a given phrase through the currently configured TTS engine:
 
 	{
 		"action": "say-text",
-		"text": "Starting PiControl"
+		"text": "Starting VoicePi"
 	}
 
 ## Type: run-command
@@ -100,7 +100,7 @@ If the application has a relative path `"./relative"`, it will be used as `"/pat
 
 	"launch-dir": "./scripts"
 
-The command will be launched in the `scripts` folder relative to the location where PiControl was launched (usually the folder it is located in).
+The command will be launched in the `scripts` folder relative to the location where VoicePi was launched (usually the folder it is located in).
 
 If you want more detailed information about these options, see the javadoc TODO link about executing commands for how these options work.
 
@@ -117,11 +117,11 @@ See Examples#Example actions TODO
 ## Developer documentation
 
 TODO verify
-All actions are located in the package `de.piegames.picontrol.action` and derive the base class `Action` in that package. To add a new action type:
+All actions are located in the package `de.piegames.voicepi.action` and derive the base class `Action` in that package. To add a new action type:
 
  - Create that new class in this packages and implement the abstract method `execute()` from `Action`
  - Add your type as constant in the enum `Action.ActionType`
- - Go to `PiControl.GSON` and add your class in the `TypeAdapter` for `Action`s
+ - Go to `VoicePi.GSON` and add your class in the `TypeAdapter` for `Action`s
  - Once the feature is merged, don't forget to document you action in the wiki and add a few examples of common use cases
 
  If you want to add features to a new action:

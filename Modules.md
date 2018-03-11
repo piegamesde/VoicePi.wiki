@@ -33,7 +33,7 @@ The `"active-modules"`-tag defines a list of those modules that should be loaded
 This module provides the possibility to communicate directly with the application through commands:
 
 	"application-control": {
-		"class-name": "de.piegames.picontrol.module.ApplicationModule",
+		"class-name": "de.piegames.voicepi.module.ApplicationModule",
 		"exit-commands": [
 			"EXIT", "QUIT", ...
 		],
@@ -48,7 +48,7 @@ It has only two functions, to reload all the modules or to stop the application.
 
 This is the only other module and the only one you will need in most of the cases. It will execute actions on specific commands. Before you start configuring it, you should get comfortable with configuring Actions TODO link.
 
-	"class-name": "de.piegames.picontrol.module.ActionModule",
+	"class-name": "de.piegames.voicepi.module.ActionModule",
 	"commands": {
 		"COMMAND1": <ACTION>,
 		"COMMAND2": <ACTION>,
@@ -59,7 +59,7 @@ This way, you can add commands that do stuff and group them into different insta
 
 To use the newly defined states, you can specify the next state of a command by adding a `"next-state": "<STATE-NAME>"` to the configuration of its respective action. If this next state is not provided, it will default to going back to the root state after having executed that command. Here a minimal example for more see TODO link:
 
-	"class-name": "de.piegames.picontrol.module.ActionModule",
+	"class-name": "de.piegames.voicepi.module.ActionModule",
 	"commands": {
 		"MUSIC PLAYER": {
 			<ACTION SETTINGS>
