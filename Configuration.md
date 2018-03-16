@@ -20,8 +20,7 @@ All the configuration of this application is stored in one single file, `config.
 		"active-modules": [],
 		"modules": {
 			<SETTINGS>
-		},
-		"corpus-history-size": 10
+		}
 	}
 
 If you don't have this file or delete it, a version with all the defaults will be restored on next start.
@@ -33,9 +32,7 @@ The `"on-XXX"` options are triggered if `XXX` happens and will then execute the 
 -"start": When starting the application
 -"exit": When stopping the application
 -"activation": When speaking the activation command
--"timeout": When speaking the activation command but no actual command for `"timeout"` seconds
-
-`"corpus-history-size"` tells how many old corpus files will be cached. This will reduce the amount of times the application will need to compile and download the corpus from the web service. See Sphinx STT TODO link
+-"timeout": When speaking the activation command but no actual command for `"timeout"` seconds. A value of zero will will disable this feature, as well as having no activation command.
 
 ## STT and TTS engine settings
 

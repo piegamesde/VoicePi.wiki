@@ -11,11 +11,16 @@ This is the default option using the Sphinx engine (TODO link) for STT. It is co
 
 Sphinx, or more precisely, Sphinx4j TODO is written purely in Java (so no platform independence breaks) and works completely offline. It requires a language model and a dictionary based on the commands it should be able to recognize. These get generated automatically through the application by using an online tool TODO link. So don't put anything super secret into your commands! No worries if you are offline, the results are cached for future use.
 
-### Rad from the standard input stream
+### Read from the standard input stream
 
-	"stt": { "class-name": "de.piegames.voicepi.stt.StdInRecognizer"}
+	"stt": {
+		"class-name": "de.piegames.voicepi.stt.StdInRecognizer",
+		"corpus-history-size": 10
+	}
 
 This (as all of the following) is not a real STT engine, but from the application's perspective there's no difference. The `StdInRecognizer` will read from the standard input stream and will "recognize" each line as a command and pass it on. This allows for piping an external STT engine (like Google) directly into the application if configured correctly.
+
+`"corpus-history-size"` tells how many old corpus files will be cached. This will reduce the amount of times the application will need to compile and download the corpus from the web service.
 
 ### Read from queued commands
 
