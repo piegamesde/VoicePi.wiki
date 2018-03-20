@@ -14,7 +14,7 @@ The full configuration documentation can be found [[here|Configuration]]
 
 Now you are ready to configure your system. To get a head start, copy some of these pre-configured modules into the `config.json` file under `"modules"`. Add the name of that module to `"active-modules"` if you want to activate it (you probably want).
 
-You can also just look around in the `config.json`, but it is recommended to at least be familiar with [[Actions|Actions]] link and how to configure them. The easiest way to add functionality is to have a look at [[preconfigured modules|Examples#preconfigured-modules]]. It is highly recommended to switch to the espeak TTS engine ([[preconfigured settings|Examples#espeak]]) since it has way better pronunciation and sound quality (It is not default since it is not written in Java and thus not guaranteed to run out of the box on all platforms which is a requirement. Installing it should be a no-brainer).
+You can also just look around in the `config.json`, but it is recommended to at least be familiar with [[Actions|Actions]] and how to configure them. The easiest way to add functionality is to have a look at [[preconfigured modules|Examples#preconfigured-modules]]. It is highly recommended to switch to the espeak TTS engine ([[preconfigured settings|Examples#espeak]]) since it has way better pronunciation and sound quality (It is not default since it is not written in Java and thus not guaranteed to run out of the box on all platforms which is a requirement. Installing it should be a no-brainer).
 
 ## An important note about commands and your configuration
 

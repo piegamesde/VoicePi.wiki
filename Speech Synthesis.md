@@ -27,7 +27,7 @@ The command to run is specified as in [[Actions#Command-parameter|Actions#the-co
 
 This engine will just dump anything said to the standard output stream, giving the possibility to pipe the application into an external TTS engine. To do so successfully, you need to disable all logs to stdout unless you want to hear them too. This can be done using the Apache Commons Logging, Log4J and Log4J2 config files.
 
-"tts": { "class-name": "de.piegames.voicepi.tts.StdOutEngine" }
+	"tts": { "class-name": "de.piegames.voicepi.tts.StdOutEngine" }
 
 ### Write to an output queue
 
