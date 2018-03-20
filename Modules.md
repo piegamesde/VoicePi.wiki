@@ -46,7 +46,7 @@ It has only two functions, to reload all the modules or to stop the application.
 
 ### ActionModule
 
-This is the only other module and the only one you will need in most of the cases. It will execute actions on specific commands. Before you start configuring it, you should get comfortable with configuring Actions TODO link.
+This is the only other module and the only one you will need in most of the cases. It will execute actions on specific commands. Before you start configuring it, you should get comfortable with configuring [[Actions|Actions]].
 
 	"class-name": "de.piegames.voicepi.module.ActionModule",
 	"commands": {
@@ -57,7 +57,7 @@ This is the only other module and the only one you will need in most of the case
 
 This way, you can add commands that do stuff and group them into different instances of this module. This will already handle many possible configurations you might want. But this module can be context specific too, which makes it really powerful. Add more tags, `"commands-<STATE-NAME>"` to create a new state and associate a list of commands to that state. The default `"commands"` tag is associated to the root state.
 
-To use the newly defined states, you can specify the next state of a command by adding a `"next-state": "<STATE-NAME>"` to the configuration of its respective action. If this next state is not provided, it will default to going back to the root state after having executed that command. Here a minimal example for more see TODO link:
+To use the newly defined states, you can specify the next state of a command by adding a `"next-state": "<STATE-NAME>"` to the configuration of its respective action. If this next state is not provided, it will default to going back to the root state after having executed that command. Here a minimal example for more see [[here|Examples#example-actions]]:
 
 	"class-name": "de.piegames.voicepi.module.ActionModule",
 	"commands": {

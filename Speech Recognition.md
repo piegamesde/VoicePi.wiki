@@ -7,9 +7,11 @@ A speech recognition system, also called _speech to text_ (STT), takes in spoken
 
 	"stt": { "class-name": "de.piegames.voicepi.stt.SphinxRecognizer"}
 
-This is the default option using the Sphinx engine (TODO link) for STT. It is configured and ready to use as-is.
+This is the default option using the [CMU Sphinx](https://cmusphinx.github.io/) speech reconition engine for STT. It is configured and ready to use as-is.
 
-Sphinx, or more precisely, Sphinx4j TODO is written purely in Java (so no platform independence breaks) and works completely offline. It requires a language model and a dictionary based on the commands it should be able to recognize. These get generated automatically through the application by using an online tool TODO link. So don't put anything super secret into your commands! No worries if you are offline, the results are cached for future use.
+Sphinx, or more precisely, [Sphinx4j](https://cmusphinx.github.io/wiki/tutorialsphinx4/) is written purely in Java (so no platform independence breaks) and works completely offline. It requires a language model and a dictionary based on the commands it should be able to recognize. These get generated automatically through the application by using an [online tool](http://www.speech.cs.cmu.edu/tools/lmtool-new.html). So don't put anything super secret into your commands! No worries if you are offline, the results are cached for future use.
+
+You can generate the language data manually and put it into the cache or modify existing data in the cache if you need to.
 
 ### Read from the standard input stream
 

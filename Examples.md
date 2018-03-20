@@ -103,7 +103,7 @@ Control the Music on console player TODO link
 ## Other TTS engines
 
 ### Espeak
-Install the espeak engine TODO link. On Linux, there should be a package with exactly that name in your favourite package manager. On Windows, get the binary somewhere and add it to your path.
+Install the [espeak engine](http://espeak.sourceforge.net/). On Linux, there should be an `espeak` package in your favourite package manager. On Windows, get the binary at sourceforge and add it to your path.
 
 	"tts": {
 		"class-name": "de.piegames.voicepi.tts.CommandSpeechEngine",
