@@ -44,7 +44,7 @@ Control your Raspberry Pi with the following commands
 
 ### MOC
 
-Control the Music on console player TODO link
+Music on Console ([MOC](http://moc.daper.net/)) is a little audio player with command line and text user interface. With this module, you can control it through VoicePi.
 
 	"mocp": {
 		"class-name": "de.piegames.voicepi.module.ActionModule",
